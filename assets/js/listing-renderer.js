@@ -108,6 +108,7 @@ function renderThumbnail(post, className, sizes) {
 }
 // Explicit routes only: unknown/future projects retain the article fallback.
 const PROJECT_APPS = {
+  'infinitimarkets': ['/markets/', 'InfinitiMarkets'],
   'canvas-lab-studio': ['/canvas-lab/', 'Canvas Lab Studio'],
   'qr-lab-offline-generator-reader': ['/qr/', 'QR Lab'],
   'dayboard-local-kanban': ['/cards/', 'Dayboard'],

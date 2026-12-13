@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Look up a U.S. ticker, follow trades, and check company headlines and SEC filings. Try six sample stocks before connecting a market data provider.">
+  <meta name="theme-color" content="#2662d9">
+  <title>InfinitiMarkets — A Stock Watchlist and Research Dashboard - InfinitiLogicSolutions</title>
+
+  <link rel="manifest" href="/manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="InfinitiLogicSolutions">
+
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/custom.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/site-icon-32-v2.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/site-icon-16-v2.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/site-icon-180-v2.png">
+
+  <link rel="canonical" href="https://infinitilogicsolutions.github.io/posts/infinitimarkets.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InfinitiLogicSolutions">
+  <meta property="og:title" content="InfinitiMarkets — A Stock Watchlist and Research Dashboard">
+  <meta property="og:description" content="Look up a U.S. ticker, follow trades, and check company headlines and SEC filings. Try six sample stocks before connecting a market data provider.">
+  <meta property="og:url" content="https://infinitilogicsolutions.github.io/posts/infinitimarkets.html">
+  <meta property="og:image" content="https://infinitilogicsolutions.github.io/assets/img/og/infinitimarkets.jpg">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="InfinitiMarkets — A Stock Watchlist and Research Dashboard">
+  <meta name="twitter:description" content="Look up a U.S. ticker, follow trades, and check company headlines and SEC filings. Try six sample stocks before connecting a market data provider.">
+  <meta name="twitter:image" content="https://infinitilogicsolutions.github.io/assets/img/og/infinitimarkets.jpg">
+</head>
+<body class="min-h-screen flex flex-col" data-post-slug="infinitimarkets">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border/50">
+    <nav class="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="/index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+        <img src="/assets/img/logo-small.webp" alt="InfinitiLogicSolutions" class="w-8 h-8" width="32" height="32" decoding="async">
+        <span class="font-display text-lg font-bold gradient-text hidden sm:inline brand-text typewriter" data-text="InfinitiLogicSolutions">InfinitiLogicSolutions</span>
+      </a>
+      <ul class="flex items-center gap-1">
+        <li>
+          <a href="/index.html" class="relative px-4 py-2 text-sm font-medium transition-colors rounded-full text-muted-foreground hover:text-foreground">Home</a>
+        </li>
+        <li>
+          <a href="/about.html" class="relative px-4 py-2 text-sm font-medium transition-colors rounded-full text-muted-foreground hover:text-foreground">About</a>
+        </li>
+        <li>
+          <a href="/projects.html" class="relative px-4 py-2 text-sm font-medium transition-colors rounded-full text-muted-foreground hover:text-foreground">Projects</a>
+        </li>
+        <li>
+          <a href="/blog.html" class="relative px-4 py-2 text-sm font-medium transition-colors rounded-full text-muted-foreground hover:text-foreground">Blog</a>
+        </li>
+      </ul>
+    <div class="nav-identity" data-nav-identity="true"><span class="nav-identity-placeholder">Anonymous visitor</span></div>
+    </nav>
+  </header>
+
+  <main class="flex-1 pt-20">
+    <article class="max-w-3xl mx-auto px-6 py-24">
+      <div id="postContent" class="post-detail" data-prerendered="true">
+    <div>
+      <a href="/projects.html" class="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        Back to Projects
+      </a>
+
+      <div class="flex flex-wrap items-center gap-4 mb-6">
+        <span class="inline-flex items-center gap-1.5 text-sm font-mono px-3 py-1.5 bg-primary/10 text-primary rounded-full">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="w-3.5 h-3.5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2l3 7h7l-5.5 4.5L18 22l-6-4-6 4 1.5-8.5L2 9h7z"></path>
+          </svg>
+          React
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-sm text-muted-foreground">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="w-3.5 h-3.5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+            <path d="M16 2v4"></path>
+            <path d="M8 2v4"></path>
+            <path d="M3 10h18"></path>
+          </svg>
+          Dec 13, 2026
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-sm text-muted-foreground">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="w-3.5 h-3.5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+          2 min read
+        </span>
+      </div>
+
+      <h1 class="text-4xl md:text-5xl font-display font-bold tracking-tight mb-6">InfinitiMarkets — A Stock Watchlist and Research Dashboard</h1>
+
+      <p class="text-xl text-muted-foreground leading-relaxed mb-12 post-summary">Look up a U.S. ticker, follow trades, and check company headlines and SEC filings. Try six sample stocks before connecting a market data provider.</p>
+
+      <div class="post-content">
+        <h2>Goal</h2>
+<p>I wanted to type a ticker on my phone, check the price, and go straight to the source of a company announcement. <strong>InfinitiMarkets</strong> keeps the quote, chart, watchlist, and research links on one screen. It works independently of a brokerage account and has no trading controls.</p>
+<p><a href="https://infinitilogicsolutions.github.io/markets/">Open InfinitiMarkets</a></p>
+<h2>Features</h2>
+<ul>
+<li>Search U.S. stocks and ETFs by ticker and save up to 12 symbols on this browser.</li>
+<li>Compare the latest price with the previous close and check the quote time in Eastern Time.</li>
+<li>Review the open, day high, day low, 52-week range, and trailing price-to-earnings ratio when available.</li>
+<li>Follow incoming trades or explore historical charts from one day to one year.</li>
+<li>Read up to six recent company headlines and open the original articles.</li>
+<li>Search SEC filings for the selected company.</li>
+</ul>
+<h2>Try It Without a Key</h2>
+<p>Select <strong>NVDA</strong> in the watchlist. Switch from <strong>1D</strong> to <strong>1M</strong>, then move your finger along the chart to inspect a point. Tap <strong>Watching</strong> to remove the symbol and <strong>Watch</strong> to add it back.</p>
+<p>The six demo tickers use real company names and fictional prices. You can explore the controls without signing up for anything.</p>
+<h2>Connect Market Data</h2>
+<ol>
+<li>Open <strong>Config</strong> and enter a <a href="https://finnhub.io/register">Finnhub API key</a> for quotes, streamed trades, company metrics, and news.</li>
+<li>Optionally add a <a href="https://twelvedata.com/">Twelve Data key</a> for historical charts.</li>
+<li>Select <strong>Save &amp; connect</strong>, search for a ticker, and check the timestamp below the price.</li>
+</ol>
+<p>With Finnhub alone, the chart starts collecting trades when you select a ticker. It needs two trades to draw a line. If you open the app after the market closes, you may see a quote and an empty chart. A historical chart lets you look back at trading that happened before you opened the page.</p>
+<h2>Research a Move</h2>
+<p>Scroll to <strong>Research brief</strong> and compare the time of a headline with the part of the chart that caught your eye. Open the article to check when the company actually made the announcement. For earnings, try <strong>Search SEC filings</strong> and look for the company&#39;s release or quarterly report.</p>
+<h2>Privacy and Limits</h2>
+<p>The watchlist stays in this browser. The app sends data requests directly to the providers you connect. By default, reloading the page clears the keys. <strong>Remember keys on this device</strong> saves them unencrypted in browser storage, where other scripts on the same site can read them. Leave it unchecked on shared devices. <strong>Clear keys</strong> removes the saved copy and returns to demo mode.</p>
+<p>The app can cache its interface for offline use. Current quotes and news need a connection. Coverage and delays depend on your data plan.</p>
+<h2>Build Story</h2>
+<p><a href="https://infinitilogicsolutions.github.io/posts/building-infinitimarkets.html">Read why the price can be green while the chart is red</a>.</p>
+      </div>
+
+      <div class="flex items-center justify-between mt-12 pt-8 border-t border-border">
+        <p class="text-sm text-muted-foreground">Share this article</p>
+        <div class="flex items-center gap-2">
+          <a href="https://twitter.com/intent/tweet?text=InfinitiMarkets%20%E2%80%94%20A%20Stock%20Watchlist%20and%20Research%20Dashboard&url=https%3A%2F%2Finfinitilogicsolutions.github.io%2Fposts%2Finfinitimarkets.html" target="_blank" rel="noreferrer" class="p-2 rounded-full share-button" aria-label="Share on X">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2-2.3-.1-4.2-1.5-4.9-3.6.7.1 1.5.1 2.2-.1C3 12.7 1.6 10.6 2 8.2c.8.4 1.6.6 2.5.6C2.8 7.7 2 5.1 3.5 3.6 5.8 6.2 9.1 7.7 12.7 7.5c-.7-3.1 2-5.2 4.6-3.8 1.1-.2 2.2-.6 3.1-1.2-.3 1.1-1.1 2-2 2.6 1-.1 2-.4 3-.8z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Finfinitilogicsolutions.github.io%2Fposts%2Finfinitimarkets.html" target="_blank" rel="noreferrer" class="p-2 rounded-full share-button" aria-label="Share on LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Finfinitilogicsolutions.github.io%2Fposts%2Finfinitimarkets.html" target="_blank" rel="noreferrer" class="p-2 rounded-full share-button" aria-label="Share on Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <button class="p-2 rounded-full share-button" type="button" aria-label="Copy link" data-share-copy="true" data-share-slug="infinitimarkets" data-share-title="InfinitiMarkets%20%E2%80%94%20A%20Stock%20Watchlist%20and%20Research%20Dashboard">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <rect x="2" y="2" width="13" height="13" rx="2"></rect>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-border mt-auto">
+    <div class="max-w-5xl mx-auto px-6 py-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <img src="/assets/img/logo-small.webp" alt="InfinitiLogicSolutions" class="w-10 h-10" width="40" height="40" loading="lazy" decoding="async">
+          <div>
+            <p class="font-display font-semibold gradient-text">InfinitiLogicSolutions</p>
+            <p class="text-sm text-muted-foreground">Weekend projects powered by curiosity and AI</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="#" class="p-2 text-muted-foreground hover:text-primary transition-colors" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="#" class="p-2 text-muted-foreground hover:text-primary transition-colors" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2-2.3-.1-4.2-1.5-4.9-3.6.7.1 1.5.1 2.2-.1C3 12.7 1.6 10.6 2 8.2c.8.4 1.6.6 2.5.6C2.8 7.7 2 5.1 3.5 3.6 5.8 6.2 9.1 7.7 12.7 7.5c-.7-3.1 2-5.2 4.6-3.8 1.1-.2 2.2-.6 3.1-1.2-.3 1.1-1.1 2-2 2.6 1-.1 2-.4 3-.8z"></path>
+            </svg>
+          </a>
+          <a href="#" class="p-2 text-muted-foreground hover:text-primary transition-colors" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="#" class="p-2 text-muted-foreground hover:text-primary transition-colors" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-border text-center">
+        <p class="text-sm text-muted-foreground">© 2026 InfinitiLogicSolutions. Built on weekends with AI assistance.</p>
+      </div>
+    </div>
+  <p class="text-xs text-muted-foreground" style="text-align:center;min-height:1.5rem;padding:0 1rem 1rem" data-page-load>Page load: measuring…</p>
+  </footer>
+
+  <script defer src="/assets/js/visitor-config.js"></script>
+  <script defer src="/assets/js/fingerprint.js"></script>
+  <script defer src="/assets/js/one-tap.js"></script>
+  <script defer src="/assets/js/personalizer.js"></script>
+  <script defer src="/assets/js/tracker.js"></script>
+  <script defer src="/assets/js/article-renderer.js"></script>
+  <script defer src="/assets/js/app.js"></script>
+  <script defer src="/assets/js/typewriter.js"></script>
+  <script defer src="/assets/js/pwa.js"></script>
+  <script defer src="/assets/js/notifications.js"></script>
+  <script defer src="/assets/js/page-speed.js"></script>
+</body>
+</html>

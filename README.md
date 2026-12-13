@@ -404,3 +404,9 @@ What's next? The user's requested next step is safe mobile/touch improvement. Th
 - Validation includes repeatable generation, initial HTML content/thumbnail references, category filtering without DOM replacement, profile-event stability, no initial listing fetch, lazy SDK loading/retry/cache restoration, existing QR contact/location/offline suites and browser width checks. Actual PageSpeed scores must be measured after deployment; local responsive frames are not physical iPhone Safari tests.
 
 What's next? The user's requested next step is performance improvement while retaining Apple design principles. Review the PR, then rerun the provided mobile/desktop PageSpeed reports after deployment.
+
+## InfinitiMarkets · December 13, 2026
+
+[Open the dashboard](/markets/), [read the setup guide](/posts/infinitimarkets.html), or [read the build story](/posts/building-infinitimarkets.html). The dashboard screenshot uses fictional prices from demo mode. The two Markdown files in `posts/` are the editorial sources. Run `npm run generate` to refresh the listings, pages and thumbnails.
+
+What's next? The build story proposes showing the time of an announcement separately from the time a news outlet reported it.

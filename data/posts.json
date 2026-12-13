@@ -1,5 +1,53 @@
 [
   {
+    "id": 22,
+    "type": "blog",
+    "title": "Why Is the Price Green When the Chart Is Red?",
+    "slug": "building-infinitimarkets",
+    "date": "2026-12-13T00:00:00.000Z",
+    "summary": "Building InfinitiMarkets taught me how much a stock chart depends on when you open the app. Here’s how I handled quotes, streamed trades, and the first empty chart.",
+    "contentHtml": "<p>Imagine a stock closed yesterday at $100. You open your watchlist at lunch and the first trade you see is $105. By the time you finish your sandwich, the stock is at $103.</p>\n<p>The price badge is green. The chart is red.</p>\n<p>Both are right. The stock is up 3% since yesterday’s close and down about 1.9% since you opened the page.</p>\n<p>That little example gets at the most interesting part of building <strong>InfinitiMarkets</strong>. A percentage needs a starting point. On a phone, it’s surprisingly easy to put two different starting points an inch apart.</p>\n<p><a href=\"https://infinitilogicsolutions.github.io/markets/\">Try InfinitiMarkets</a></p>\n<h2>I Started With One Ticker</h2>\n<p>I like how quickly I can pull up a stock in Robinhood. I wanted that same quick lookup for the part I usually do next. How recent is that price? Did the company announce anything? Where’s the filing?</p>\n<p>I built a read-only dashboard in React and TypeScript. The selected ticker drives the quote, chart, and research brief. On a wide screen the watchlist sits beside them. On my phone the ticker search stays at the top so I can go straight to a company.</p>\n<h2>The First Quote Arrives Alone</h2>\n<p>When I select a ticker, the app asks Finnhub for a snapshot. That gives me the latest price, the previous close, the opening price, and the day’s high and low. It also gives me a timestamp, which I display in Eastern Time.</p>\n<p>Those numbers are enough to calculate the green badge. They leave one question unanswered. <strong>Did the stock hit its high before or after it hit its low?</strong></p>\n<p>I could draw a line through the open, high, low, and latest price. The line would look convincing. I’d have invented the order of the trades.</p>\n<p>So the chart starts empty.</p>\n<h2>What the Browser Actually Saw</h2>\n<p>After the snapshot, the app opens a WebSocket connection to Finnhub. It subscribes to the selected ticker and the watchlist, then uses trades for the selected symbol to draw the session chart.</p>\n<p>The first trade gives me a point. The second gives me a line. I keep up to 500 recent trades, so the left edge moves as older points drop out. On a busy stock, that window might cover very little time.</p>\n<p>That’s why the label <strong>Session trades</strong> matters. The line shows what arrived while I was watching. The badge keeps yesterday’s close as its reference, even as the chart moves on.</p>\n<p>If I want to see what happened at the opening bell after arriving at lunch, I need history. An optional Twelve Data connection supplies it. The one-day view requests 78 five-minute bars, enough for a typical six-and-a-half-hour U.S. trading session. The longer views use wider intervals.</p>\n<h2>Switching Tickers Mid-Request</h2>\n<p>Suppose I open NVDA and immediately switch to AAPL. The Apple quote comes back first. A second later, NVIDIA’s headlines arrive.</p>\n<p>Without a little housekeeping, I could end up reading about one company under another company’s price. That’s a much harder error to spot than a blank chart.</p>\n<p>When the selection changes, I cancel the old requests, close the previous socket, and clear the session points. The app also checks whether a request was canceled before putting the result on screen. The chart and the news start fresh together.</p>\n<h2>A Headline Is a Lead</h2>\n<p>Say the chart jumps at 10:15 a.m. and an article appears at 10:40. The article might be reporting an announcement from 10:00. Or the reporter might be trying to explain the same jump I’m looking at.</p>\n<p>I kept the research brief simple. It shows the move against the previous close, recent headlines with their sources and timestamps, and a link to search SEC filings. I can open the release and check the sequence myself.</p>\n<p>That’s also the first improvement I’d make to the chart. I’d like to mark the time of the original announcement and the time of the first article separately. Sometimes the most useful thing a chart can show is the gap between those two dots.</p>\n<p><a href=\"https://infinitilogicsolutions.github.io/markets/\">Open InfinitiMarkets</a> or <a href=\"https://infinitilogicsolutions.github.io/posts/infinitimarkets.html\">view the project and setup guide</a>.</p>",
+    "coverImage": "assets/img/og/infinitimarkets.jpg",
+    "thumbnail": {
+      "src": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp",
+      "srcset": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-160.webp 160w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp 480w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-960.webp 960w",
+      "width": 960,
+      "height": 540
+    },
+    "tags": [
+      "Software Architecture",
+      "React",
+      "TypeScript",
+      "WebSockets"
+    ],
+    "active": true,
+    "featured": false
+  },
+  {
+    "id": 21,
+    "type": "project",
+    "title": "InfinitiMarkets — A Stock Watchlist and Research Dashboard",
+    "slug": "infinitimarkets",
+    "date": "2026-12-13T00:00:00.000Z",
+    "summary": "Look up a U.S. ticker, follow trades, and check company headlines and SEC filings. Try six sample stocks before connecting a market data provider.",
+    "contentHtml": "<h2>Goal</h2>\n<p>I wanted to type a ticker on my phone, check the price, and go straight to the source of a company announcement. <strong>InfinitiMarkets</strong> keeps the quote, chart, watchlist, and research links on one screen. It works independently of a brokerage account and has no trading controls.</p>\n<p><a href=\"https://infinitilogicsolutions.github.io/markets/\">Open InfinitiMarkets</a></p>\n<h2>Features</h2>\n<ul>\n<li>Search U.S. stocks and ETFs by ticker and save up to 12 symbols on this browser.</li>\n<li>Compare the latest price with the previous close and check the quote time in Eastern Time.</li>\n<li>Review the open, day high, day low, 52-week range, and trailing price-to-earnings ratio when available.</li>\n<li>Follow incoming trades or explore historical charts from one day to one year.</li>\n<li>Read up to six recent company headlines and open the original articles.</li>\n<li>Search SEC filings for the selected company.</li>\n</ul>\n<h2>Try It Without a Key</h2>\n<p>Select <strong>NVDA</strong> in the watchlist. Switch from <strong>1D</strong> to <strong>1M</strong>, then move your finger along the chart to inspect a point. Tap <strong>Watching</strong> to remove the symbol and <strong>Watch</strong> to add it back.</p>\n<p>The six demo tickers use real company names and fictional prices. You can explore the controls without signing up for anything.</p>\n<h2>Connect Market Data</h2>\n<ol>\n<li>Open <strong>Config</strong> and enter a <a href=\"https://finnhub.io/register\">Finnhub API key</a> for quotes, streamed trades, company metrics, and news.</li>\n<li>Optionally add a <a href=\"https://twelvedata.com/\">Twelve Data key</a> for historical charts.</li>\n<li>Select <strong>Save &amp; connect</strong>, search for a ticker, and check the timestamp below the price.</li>\n</ol>\n<p>With Finnhub alone, the chart starts collecting trades when you select a ticker. It needs two trades to draw a line. If you open the app after the market closes, you may see a quote and an empty chart. A historical chart lets you look back at trading that happened before you opened the page.</p>\n<h2>Research a Move</h2>\n<p>Scroll to <strong>Research brief</strong> and compare the time of a headline with the part of the chart that caught your eye. Open the article to check when the company actually made the announcement. For earnings, try <strong>Search SEC filings</strong> and look for the company&#39;s release or quarterly report.</p>\n<h2>Privacy and Limits</h2>\n<p>The watchlist stays in this browser. The app sends data requests directly to the providers you connect. By default, reloading the page clears the keys. <strong>Remember keys on this device</strong> saves them unencrypted in browser storage, where other scripts on the same site can read them. Leave it unchecked on shared devices. <strong>Clear keys</strong> removes the saved copy and returns to demo mode.</p>\n<p>The app can cache its interface for offline use. Current quotes and news need a connection. Coverage and delays depend on your data plan.</p>\n<h2>Build Story</h2>\n<p><a href=\"https://infinitilogicsolutions.github.io/posts/building-infinitimarkets.html\">Read why the price can be green while the chart is red</a>.</p>",
+    "coverImage": "assets/img/og/infinitimarkets.jpg",
+    "thumbnail": {
+      "src": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp",
+      "srcset": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-160.webp 160w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp 480w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-960.webp 960w",
+      "width": 960,
+      "height": 540
+    },
+    "tags": [
+      "React",
+      "TypeScript",
+      "WebSockets",
+      "GitHub Pages"
+    ],
+    "active": true,
+    "featured": true
+  },
+  {
     "id": 20,
     "type": "blog",
     "title": "I Built a Little Photo Studio That Keeps the Editing in Your Browser",

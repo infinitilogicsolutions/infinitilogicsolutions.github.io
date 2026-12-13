@@ -17,6 +17,12 @@
     "width": 960,
     "height": 540
   },
+  "assets/img/og/infinitimarkets.jpg": {
+    "src": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp",
+    "srcset": "/assets/img/thumbs/infinitimarkets-f6f7db72a9-160.webp 160w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-480.webp 480w, /assets/img/thumbs/infinitimarkets-f6f7db72a9-960.webp 960w",
+    "width": 960,
+    "height": 540
+  },
   "assets/img/og/paperlens.jpg": {
     "src": "/assets/img/thumbs/paperlens-e2fb876f59-480.webp",
     "srcset": "/assets/img/thumbs/paperlens-e2fb876f59-160.webp 160w, /assets/img/thumbs/paperlens-e2fb876f59-480.webp 480w, /assets/img/thumbs/paperlens-e2fb876f59-960.webp 960w",
