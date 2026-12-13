@@ -212,3 +212,9 @@ What's next? The user's requested next step is safe mobile/touch improvement. Th
 - Validation includes repeatable generation, initial HTML content/thumbnail references, category filtering without DOM replacement, profile-event stability, no initial listing fetch, lazy SDK loading/retry/cache restoration, existing QR contact/location/offline suites and browser width checks. Actual PageSpeed scores must be measured after deployment; local responsive frames are not physical iPhone Safari tests.
 
 What's next? The user's requested next step is performance improvement while retaining Apple design principles. Review the PR, then rerun the provided mobile/desktop PageSpeed reports after deployment.
+
+## December 13, 2026 · InfinitiMarkets
+
+- Added a featured project guide and a companion article on chart time ranges, streamed quotes and research.
+- Linked the dashboard from the homepage and project listing, with a demo screenshot and responsive thumbnails.
+- Refreshed the portfolio cache and excluded the dashboard route from the root worker.

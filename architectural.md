@@ -288,3 +288,7 @@ What's next? The user's requested next step is safe mobile/touch improvement. Th
 - Validation includes repeatable generation, initial HTML content/thumbnail references, category filtering without DOM replacement, profile-event stability, no initial listing fetch, lazy SDK loading/retry/cache restoration, existing QR contact/location/offline suites and browser width checks. Actual PageSpeed scores must be measured after deployment; local responsive frames are not physical iPhone Safari tests.
 
 What's next? The user's requested next step is performance improvement while retaining Apple design principles. Review the PR, then rerun the provided mobile/desktop PageSpeed reports after deployment.
+
+## InfinitiMarkets · December 13, 2026
+
+The shared listing renderer maps the featured project slug `infinitimarkets` to `/markets/`. Its secondary link opens the generated project guide. The blog and project share a demo screenshot and responsive WebP variants. The portfolio cache advances to v13 so returning readers receive the new listings. The root worker leaves the markets route to the app's own worker. Publishing editorial content does not rebuild the dashboard.

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-blog-v12';
+const CACHE_NAME = 'my-blog-v13';
 const POSTS_JSON_PATH = '/data/posts.json';
 const POSTS_INDEX_PATH = '/data/posts-index.json';
 const POST_ROUTE_PATTERN = /^\/posts\/[^/]+\.html$/;
@@ -105,6 +105,7 @@ self.addEventListener('fetch', (event) => {
       requestUrl.pathname === '/dictionary' || requestUrl.pathname.startsWith('/dictionary/') ||
       requestUrl.pathname === '/scan' || requestUrl.pathname.startsWith('/scan/') ||
       requestUrl.pathname === '/cards' || requestUrl.pathname.startsWith('/cards/') ||
+      requestUrl.pathname === '/markets' || requestUrl.pathname.startsWith('/markets/') ||
       requestUrl.pathname === '/qr' || requestUrl.pathname.startsWith('/qr/')) return;
   const isPostDocument = isDocument && isGeneratedPostRoute(requestUrl.pathname);
 
